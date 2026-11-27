@@ -19,9 +19,9 @@ CHIP-8 is an interpreted programming language and virtual machine created in the
 • Input: A 16-key hexadecimal keypad (arranged from 0 to F).
 • Instruction Set: Around 35 two-byte opcodes stored in big-endian format.
 
-## the blog:
+## the technical description:
 
-https://omokute.blogspot.com/ 
+http://devernay.free.fr/hacks/chip8/C8TECH10.HTM#0.0
 
 ## games available:
 - Pong
